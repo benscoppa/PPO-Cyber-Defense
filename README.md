@@ -1,0 +1,1 @@
+Simple Cybersecurity Gymnasium environment. Utilizes attacking and defending PPO agents that compete in a self-play style, where the defender learns to beat the attacker, and then the attacker learns to counter it through multiple rounds.
